@@ -357,7 +357,7 @@ def _gen_donuts(conn, tbl: str, category: List[str], charts: list):
             "title":       f"{cat_col} Distribution",
             "description": f"Record breakdown by {cat_col}",
             "data":        data,
-            "config":      {"nameKey": "name", "valueKey": "value"},
+            "config":      {"nameKey": "name", "valueKey": "value", "filterCol": cat_col},
         })
 
 

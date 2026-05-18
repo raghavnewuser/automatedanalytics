@@ -29,10 +29,11 @@ export const getCharts = (id: number) => api.get(`/datasets/${id}/charts`);
 export const getDrilldown = (
   id: number,
   filterCol?: string,
-  filterVal?: string
+  filterVal?: string,
+  page = 0,
 ) =>
   api.get(`/datasets/${id}/drilldown`, {
-    params: { filter_col: filterCol, filter_val: filterVal },
+    params: { filter_col: filterCol, filter_val: filterVal, page },
   });
 
 export const nlQuery = (id: number, query: string) =>
